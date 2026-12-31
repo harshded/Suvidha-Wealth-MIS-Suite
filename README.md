@@ -1,9 +1,13 @@
 # Wealth Operations MIS Suite — 7 Reusable Excel Templates & Interactive Streamlit App
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B%20%7C%20pandas%20%7C%20openpyxl-3776AB?logo=python&logoColor=white)](src/mis_logic.py)
-[![Streamlit](https://img.shields.io/badge/Streamlit-7--Workflow%20MIS%20App-FF4B4B?logo=streamlit&logoColor=white)](streamlit_app.py)
+[![Streamlit](https://img.shields.io/badge/Streamlit-7--Workflow%20MIS%20App-FF4B4B?logo=streamlit&logoColor=white)](https://suvidha-wealth-mis-suite.streamlit.app)
 [![Excel](https://img.shields.io/badge/Excel-7%20Live--Formula%20Templates-217346?logo=microsoftexcel&logoColor=white)](excel_templates/)
 [![Pytest](https://img.shields.io/badge/Pytest-3%20Test%20Suites-2E7D32?logo=pytest&logoColor=white)](tests/)
+---
+
+> **Live Interactive Dashboard:** [Wealth Operations MIS Suite](https://suvidha-wealth-mis-suite.streamlit.app)
+---
 
 An end-to-end **Wealth Management & Advisory MIS Suite** built from a 9-month MIS Executive Internship workflow supporting **3 Relationship Managers (RMs)** across **Mutual Funds (SIPs & Lumpsum), Life/Health Insurance, and Corporate Fixed Deposits**. It combines **7 live-formula `.xlsx` Excel MIS templates** (`excel_templates/`) with a **7-dashboard interactive Streamlit application** (`streamlit_app.py`) where users can explore realistic synthetic wealth data, download templates, or upload their own CSV/Excel files to generate instant exception queues and RM call sheets.
 
