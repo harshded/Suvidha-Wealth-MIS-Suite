@@ -1,0 +1,71 @@
+Client_ID,RM_Name,Primary_Request_Type,Quarterly_Requests,Avg_Handling_Mins
+FAM-1001,Priya Deshmukh,Tax / ELSS Certificate,2,12
+FAM-1003,Rohan Kulkarni,SIP / Folio Summary,3,12
+FAM-1004,Rohan Kulkarni,Portfolio Valuation,1,10
+FAM-1005,Amit Joshi,Tax / ELSS Certificate,1,15
+FAM-1006,Priya Deshmukh,Tax / ELSS Certificate,4,12
+FAM-1007,Rohan Kulkarni,Tax / ELSS Certificate,1,15
+FAM-1008,Rohan Kulkarni,Portfolio Valuation,5,15
+FAM-1009,Rohan Kulkarni,SIP / Folio Summary,4,10
+FAM-1010,Rohan Kulkarni,Portfolio Valuation,2,18
+FAM-1011,Rohan Kulkarni,Portfolio Valuation,1,18
+FAM-1012,Priya Deshmukh,Capital Gain Statement,1,20
+FAM-1013,Priya Deshmukh,Portfolio Valuation,6,18
+FAM-1014,Rohan Kulkarni,Portfolio Valuation,3,18
+FAM-1015,Priya Deshmukh,Capital Gain Statement,4,15
+FAM-1017,Priya Deshmukh,Tax / ELSS Certificate,1,18
+FAM-1018,Amit Joshi,SIP / Folio Summary,1,10
+FAM-1019,Priya Deshmukh,Portfolio Valuation,2,20
+FAM-1020,Priya Deshmukh,Capital Gain Statement,1,15
+FAM-1021,Priya Deshmukh,Tax / ELSS Certificate,2,10
+FAM-1023,Amit Joshi,Portfolio Valuation,1,10
+FAM-1025,Rohan Kulkarni,Portfolio Valuation,2,15
+FAM-1026,Rohan Kulkarni,Tax / ELSS Certificate,3,15
+FAM-1027,Rohan Kulkarni,Capital Gain Statement,2,18
+FAM-1029,Rohan Kulkarni,Capital Gain Statement,2,20
+FAM-1030,Rohan Kulkarni,Capital Gain Statement,4,10
+FAM-1031,Priya Deshmukh,SIP / Folio Summary,1,18
+FAM-1032,Rohan Kulkarni,Tax / ELSS Certificate,4,12
+FAM-1034,Amit Joshi,Capital Gain Statement,1,12
+FAM-1035,Rohan Kulkarni,Capital Gain Statement,2,18
+FAM-1036,Amit Joshi,Tax / ELSS Certificate,3,10
+FAM-1037,Rohan Kulkarni,Portfolio Valuation,1,18
+FAM-1038,Rohan Kulkarni,Portfolio Valuation,1,12
+FAM-1040,Rohan Kulkarni,Capital Gain Statement,2,18
+FAM-1041,Priya Deshmukh,Portfolio Valuation,1,18
+FAM-1042,Priya Deshmukh,Capital Gain Statement,1,10
+FAM-1043,Priya Deshmukh,SIP / Folio Summary,4,18
+FAM-1044,Rohan Kulkarni,Tax / ELSS Certificate,3,10
+FAM-1045,Rohan Kulkarni,Portfolio Valuation,4,12
+FAM-1047,Rohan Kulkarni,SIP / Folio Summary,3,12
+FAM-1048,Rohan Kulkarni,Capital Gain Statement,1,12
+FAM-1052,Amit Joshi,Capital Gain Statement,5,12
+FAM-1053,Rohan Kulkarni,Portfolio Valuation,2,15
+FAM-1055,Rohan Kulkarni,Tax / ELSS Certificate,6,20
+FAM-1056,Priya Deshmukh,Portfolio Valuation,3,10
+FAM-1058,Amit Joshi,Capital Gain Statement,4,20
+FAM-1059,Rohan Kulkarni,Portfolio Valuation,6,18
+FAM-1060,Amit Joshi,Tax / ELSS Certificate,2,10
+FAM-1061,Rohan Kulkarni,Tax / ELSS Certificate,1,18
+FAM-1064,Rohan Kulkarni,Tax / ELSS Certificate,4,18
+FAM-1065,Rohan Kulkarni,SIP / Folio Summary,1,18
+FAM-1066,Amit Joshi,Portfolio Valuation,1,20
+FAM-1067,Priya Deshmukh,SIP / Folio Summary,5,18
+FAM-1068,Amit Joshi,SIP / Folio Summary,3,18
+FAM-1069,Priya Deshmukh,Capital Gain Statement,1,15
+FAM-1071,Rohan Kulkarni,Portfolio Valuation,1,15
+FAM-1072,Amit Joshi,Portfolio Valuation,1,20
+FAM-1073,Priya Deshmukh,Portfolio Valuation,3,12
+FAM-1074,Rohan Kulkarni,SIP / Folio Summary,1,20
+FAM-1075,Rohan Kulkarni,Portfolio Valuation,2,20
+FAM-1076,Amit Joshi,Portfolio Valuation,3,18
+FAM-1077,Amit Joshi,Capital Gain Statement,1,20
+FAM-1079,Priya Deshmukh,SIP / Folio Summary,2,10
+FAM-1080,Amit Joshi,Capital Gain Statement,2,20
+FAM-1081,Rohan Kulkarni,Tax / ELSS Certificate,4,20
+FAM-1083,Rohan Kulkarni,Tax / ELSS Certificate,1,15
+FAM-1084,Rohan Kulkarni,SIP / Folio Summary,1,12
+FAM-1085,Rohan Kulkarni,SIP / Folio Summary,3,12
+FAM-1086,Rohan Kulkarni,Tax / ELSS Certificate,2,20
+FAM-1087,Rohan Kulkarni,Portfolio Valuation,2,20
+FAM-1090,Amit Joshi,SIP / Folio Summary,3,12

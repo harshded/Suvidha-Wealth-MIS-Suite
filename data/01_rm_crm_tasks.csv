@@ -1,0 +1,151 @@
+Task_ID,Client_ID,RM_Name,Query_Category,Open_Date,Close_Date,Ticket_Status,Turnaround_Hours
+TSK-2001,FAM-1003,Rohan Kulkarni,Redemption Request,2026-12-23,,Open,51.3
+TSK-2002,FAM-1052,Amit Joshi,Nominee Update,2026-12-28,2026-12-29,Closed,3.4
+TSK-2003,FAM-1042,Priya Deshmukh,Redemption Request,2026-11-22,,Open,13.8
+TSK-2004,FAM-1004,Rohan Kulkarni,Redemption Request,2026-12-03,2026-12-04,Closed,18.1
+TSK-2005,FAM-1079,Priya Deshmukh,Nominee Update,2026-12-18,,Open,7.0
+TSK-2006,FAM-1090,Amit Joshi,Capital Gain Statement,2026-12-10,,Open,8.1
+TSK-2007,FAM-1085,Rohan Kulkarni,Redemption Request,2026-12-04,2026-12-05,Closed,30.4
+TSK-2008,FAM-1051,Rohan Kulkarni,SIP Modification,2026-11-18,2026-11-20,Closed,53.7
+TSK-2009,FAM-1021,Priya Deshmukh,Capital Gain Statement,2026-12-05,,Open,9.0
+TSK-2010,FAM-1075,Rohan Kulkarni,KYC / Bank Update,2026-11-22,2026-11-23,Closed,42.9
+TSK-2011,FAM-1056,Priya Deshmukh,Nominee Update,2026-11-30,2026-12-01,Closed,11.7
+TSK-2012,FAM-1009,Rohan Kulkarni,Capital Gain Statement,2026-12-12,2026-12-13,Closed,37.6
+TSK-2013,FAM-1033,Rohan Kulkarni,SIP Modification,2026-11-17,2026-11-18,Closed,29.8
+TSK-2014,FAM-1033,Rohan Kulkarni,KYC / Bank Update,2026-11-30,2026-12-01,Closed,41.2
+TSK-2015,FAM-1083,Rohan Kulkarni,KYC / Bank Update,2026-11-24,2026-11-25,Closed,25.4
+TSK-2016,FAM-1025,Rohan Kulkarni,Portfolio Valuation,2026-11-19,2026-11-20,Closed,44.1
+TSK-2017,FAM-1019,Priya Deshmukh,KYC / Bank Update,2026-12-19,2026-12-20,Closed,11.8
+TSK-2018,FAM-1033,Rohan Kulkarni,Nominee Update,2026-12-23,2026-12-24,Closed,35.3
+TSK-2019,FAM-1071,Rohan Kulkarni,KYC / Bank Update,2026-11-22,2026-11-23,Closed,30.1
+TSK-2020,FAM-1056,Priya Deshmukh,SIP Modification,2026-12-03,2026-12-04,Closed,12.1
+TSK-2021,FAM-1050,Priya Deshmukh,Nominee Update,2026-12-02,2026-12-03,Closed,5.9
+TSK-2022,FAM-1064,Rohan Kulkarni,Portfolio Valuation,2026-11-29,,Open,41.8
+TSK-2023,FAM-1019,Priya Deshmukh,Portfolio Valuation,2026-12-13,2026-12-14,Closed,6.7
+TSK-2024,FAM-1032,Rohan Kulkarni,Portfolio Valuation,2026-12-06,2026-12-07,Closed,44.4
+TSK-2025,FAM-1044,Rohan Kulkarni,KYC / Bank Update,2026-11-26,,Open,35.7
+TSK-2026,FAM-1075,Rohan Kulkarni,Redemption Request,2026-11-16,2026-11-17,Closed,18.7
+TSK-2027,FAM-1002,Rohan Kulkarni,KYC / Bank Update,2026-12-08,,Open,29.3
+TSK-2028,FAM-1065,Rohan Kulkarni,Capital Gain Statement,2026-11-22,2026-11-24,Closed,52.1
+TSK-2029,FAM-1003,Rohan Kulkarni,KYC / Bank Update,2026-12-06,2026-12-07,Closed,30.8
+TSK-2030,FAM-1043,Priya Deshmukh,KYC / Bank Update,2026-12-22,2026-12-23,Closed,13.8
+TSK-2031,FAM-1079,Priya Deshmukh,KYC / Bank Update,2026-12-29,2026-12-30,Closed,3.9
+TSK-2032,FAM-1035,Rohan Kulkarni,Capital Gain Statement,2026-12-06,2026-12-07,Closed,30.4
+TSK-2033,FAM-1041,Priya Deshmukh,Capital Gain Statement,2026-12-13,2026-12-14,Closed,11.3
+TSK-2034,FAM-1072,Amit Joshi,Capital Gain Statement,2026-12-29,,Open,8.9
+TSK-2035,FAM-1008,Rohan Kulkarni,SIP Modification,2026-11-19,,Open,19.5
+TSK-2036,FAM-1003,Rohan Kulkarni,Nominee Update,2026-11-21,,Open,23.8
+TSK-2037,FAM-1030,Rohan Kulkarni,SIP Modification,2026-12-01,2026-12-02,Closed,44.6
+TSK-2038,FAM-1082,Priya Deshmukh,Capital Gain Statement,2026-12-23,,Open,11.6
+TSK-2039,FAM-1003,Rohan Kulkarni,KYC / Bank Update,2026-12-11,2026-12-12,Closed,39.9
+TSK-2040,FAM-1088,Rohan Kulkarni,Nominee Update,2026-12-18,2026-12-19,Closed,20.9
+TSK-2041,FAM-1087,Rohan Kulkarni,Portfolio Valuation,2026-12-11,2026-12-13,Closed,50.3
+TSK-2042,FAM-1067,Priya Deshmukh,Capital Gain Statement,2026-12-28,2026-12-29,Closed,6.8
+TSK-2043,FAM-1084,Rohan Kulkarni,KYC / Bank Update,2026-12-09,2026-12-10,Closed,18.5
+TSK-2044,FAM-1047,Rohan Kulkarni,SIP Modification,2026-11-20,2026-11-22,Closed,51.9
+TSK-2045,FAM-1089,Rohan Kulkarni,Redemption Request,2026-11-27,,Open,54.7
+TSK-2046,FAM-1043,Priya Deshmukh,Capital Gain Statement,2026-12-03,2026-12-04,Closed,12.1
+TSK-2047,FAM-1022,Amit Joshi,KYC / Bank Update,2026-12-13,2026-12-14,Closed,10.0
+TSK-2048,FAM-1079,Priya Deshmukh,Capital Gain Statement,2026-12-06,2026-12-07,Closed,6.7
+TSK-2049,FAM-1030,Rohan Kulkarni,Redemption Request,2026-12-08,,Open,48.3
+TSK-2050,FAM-1020,Priya Deshmukh,Portfolio Valuation,2026-11-25,2026-11-26,Closed,3.1
+TSK-2051,FAM-1051,Rohan Kulkarni,KYC / Bank Update,2026-11-29,,Open,39.1
+TSK-2052,FAM-1050,Priya Deshmukh,SIP Modification,2026-12-02,,Open,11.7
+TSK-2053,FAM-1033,Rohan Kulkarni,Redemption Request,2026-12-11,,Open,43.2
+TSK-2054,FAM-1053,Rohan Kulkarni,Capital Gain Statement,2026-11-25,2026-11-26,Closed,30.6
+TSK-2055,FAM-1032,Rohan Kulkarni,Nominee Update,2026-12-23,,Open,45.4
+TSK-2056,FAM-1087,Rohan Kulkarni,Capital Gain Statement,2026-12-19,2026-12-20,Closed,25.3
+TSK-2057,FAM-1056,Priya Deshmukh,SIP Modification,2026-11-22,,Open,6.1
+TSK-2058,FAM-1047,Rohan Kulkarni,SIP Modification,2026-12-19,2026-12-20,Closed,29.5
+TSK-2059,FAM-1007,Rohan Kulkarni,Nominee Update,2026-11-25,2026-11-26,Closed,29.1
+TSK-2060,FAM-1072,Amit Joshi,KYC / Bank Update,2026-12-24,2026-12-25,Closed,9.9
+TSK-2061,FAM-1044,Rohan Kulkarni,KYC / Bank Update,2026-12-19,,Open,54.7
+TSK-2062,FAM-1008,Rohan Kulkarni,Nominee Update,2026-12-05,2026-12-06,Closed,36.7
+TSK-2063,FAM-1025,Rohan Kulkarni,SIP Modification,2026-11-24,,Open,54.1
+TSK-2064,FAM-1051,Rohan Kulkarni,Redemption Request,2026-11-22,2026-11-23,Closed,40.7
+TSK-2065,FAM-1054,Rohan Kulkarni,Capital Gain Statement,2026-12-11,2026-12-13,Closed,50.7
+TSK-2066,FAM-1006,Priya Deshmukh,SIP Modification,2026-11-21,,Open,13.6
+TSK-2067,FAM-1020,Priya Deshmukh,Redemption Request,2026-11-18,2026-11-19,Closed,3.9
+TSK-2068,FAM-1002,Rohan Kulkarni,Capital Gain Statement,2026-12-04,2026-12-05,Closed,35.1
+TSK-2069,FAM-1038,Rohan Kulkarni,Nominee Update,2026-12-12,2026-12-13,Closed,44.7
+TSK-2070,FAM-1035,Rohan Kulkarni,SIP Modification,2026-11-20,2026-11-21,Closed,40.4
+TSK-2071,FAM-1065,Rohan Kulkarni,SIP Modification,2026-12-16,2026-12-17,Closed,42.6
+TSK-2072,FAM-1026,Rohan Kulkarni,Capital Gain Statement,2026-12-11,2026-12-12,Closed,40.6
+TSK-2073,FAM-1055,Rohan Kulkarni,Capital Gain Statement,2026-11-16,,Open,29.6
+TSK-2074,FAM-1061,Rohan Kulkarni,KYC / Bank Update,2026-12-02,,Open,21.1
+TSK-2075,FAM-1069,Priya Deshmukh,Nominee Update,2026-12-14,2026-12-15,Closed,3.3
+TSK-2076,FAM-1080,Amit Joshi,Nominee Update,2026-11-23,2026-11-24,Closed,10.6
+TSK-2077,FAM-1080,Amit Joshi,Redemption Request,2026-12-28,2026-12-29,Closed,9.0
+TSK-2078,FAM-1020,Priya Deshmukh,KYC / Bank Update,2026-12-19,2026-12-20,Closed,14.0
+TSK-2079,FAM-1072,Amit Joshi,Portfolio Valuation,2026-12-08,2026-12-09,Closed,6.0
+TSK-2080,FAM-1060,Amit Joshi,KYC / Bank Update,2026-12-04,2026-12-05,Closed,8.4
+TSK-2081,FAM-1077,Amit Joshi,Capital Gain Statement,2026-12-28,2026-12-29,Closed,6.4
+TSK-2082,FAM-1049,Rohan Kulkarni,Redemption Request,2026-11-28,,Open,49.3
+TSK-2083,FAM-1007,Rohan Kulkarni,KYC / Bank Update,2026-12-18,2026-12-19,Closed,37.7
+TSK-2084,FAM-1006,Priya Deshmukh,Capital Gain Statement,2026-12-17,,Open,5.9
+TSK-2085,FAM-1087,Rohan Kulkarni,Redemption Request,2026-11-29,2026-11-30,Closed,22.6
+TSK-2086,FAM-1082,Priya Deshmukh,KYC / Bank Update,2026-12-20,,Open,6.4
+TSK-2087,FAM-1011,Rohan Kulkarni,SIP Modification,2026-12-01,2026-12-03,Closed,54.0
+TSK-2088,FAM-1088,Rohan Kulkarni,KYC / Bank Update,2026-12-12,,Open,37.3
+TSK-2089,FAM-1046,Amit Joshi,Redemption Request,2026-12-01,2026-12-02,Closed,7.2
+TSK-2090,FAM-1014,Rohan Kulkarni,KYC / Bank Update,2026-12-26,2026-12-27,Closed,28.5
+TSK-2091,FAM-1063,Rohan Kulkarni,Capital Gain Statement,2026-12-13,,Open,49.2
+TSK-2092,FAM-1080,Amit Joshi,Redemption Request,2026-11-18,,Open,6.7
+TSK-2093,FAM-1044,Rohan Kulkarni,Capital Gain Statement,2026-11-25,,Open,47.0
+TSK-2094,FAM-1046,Amit Joshi,KYC / Bank Update,2026-11-24,2026-11-25,Closed,5.8
+TSK-2095,FAM-1059,Rohan Kulkarni,Nominee Update,2026-12-06,2026-12-07,Closed,32.7
+TSK-2096,FAM-1072,Amit Joshi,Capital Gain Statement,2026-12-28,2026-12-29,Closed,3.6
+TSK-2097,FAM-1070,Amit Joshi,Nominee Update,2026-12-24,2026-12-25,Closed,7.0
+TSK-2098,FAM-1084,Rohan Kulkarni,Capital Gain Statement,2026-12-21,2026-12-22,Closed,20.8
+TSK-2099,FAM-1087,Rohan Kulkarni,Nominee Update,2026-12-05,2026-12-06,Closed,42.7
+TSK-2100,FAM-1066,Amit Joshi,KYC / Bank Update,2026-12-10,2026-12-11,Closed,7.8
+TSK-2101,FAM-1018,Amit Joshi,Capital Gain Statement,2026-11-21,2026-11-22,Closed,3.1
+TSK-2102,FAM-1022,Amit Joshi,Nominee Update,2026-12-03,2026-12-04,Closed,10.8
+TSK-2103,FAM-1070,Amit Joshi,Portfolio Valuation,2026-12-20,2026-12-21,Closed,8.4
+TSK-2104,FAM-1007,Rohan Kulkarni,SIP Modification,2026-12-12,2026-12-13,Closed,31.6
+TSK-2105,FAM-1074,Rohan Kulkarni,Portfolio Valuation,2026-11-17,,Open,48.1
+TSK-2106,FAM-1041,Priya Deshmukh,Redemption Request,2026-11-21,2026-11-22,Closed,10.5
+TSK-2107,FAM-1055,Rohan Kulkarni,Portfolio Valuation,2026-11-20,,Open,27.7
+TSK-2108,FAM-1070,Amit Joshi,KYC / Bank Update,2026-12-12,2026-12-13,Closed,8.3
+TSK-2109,FAM-1080,Amit Joshi,Capital Gain Statement,2026-12-11,2026-12-12,Closed,7.9
+TSK-2110,FAM-1039,Rohan Kulkarni,Portfolio Valuation,2026-12-18,2026-12-20,Closed,56.0
+TSK-2111,FAM-1074,Rohan Kulkarni,Capital Gain Statement,2026-12-08,2026-12-09,Closed,39.8
+TSK-2112,FAM-1085,Rohan Kulkarni,Nominee Update,2026-12-05,2026-12-06,Closed,28.4
+TSK-2113,FAM-1006,Priya Deshmukh,Capital Gain Statement,2026-11-22,2026-11-23,Closed,11.2
+TSK-2114,FAM-1019,Priya Deshmukh,SIP Modification,2026-11-22,2026-11-23,Closed,11.8
+TSK-2115,FAM-1079,Priya Deshmukh,Portfolio Valuation,2026-11-18,,Open,10.5
+TSK-2116,FAM-1018,Amit Joshi,Capital Gain Statement,2026-12-11,,Open,9.2
+TSK-2117,FAM-1012,Priya Deshmukh,SIP Modification,2026-12-12,2026-12-13,Closed,6.6
+TSK-2118,FAM-1065,Rohan Kulkarni,SIP Modification,2026-12-07,2026-12-08,Closed,38.2
+TSK-2119,FAM-1059,Rohan Kulkarni,Portfolio Valuation,2026-12-12,,Open,46.4
+TSK-2120,FAM-1008,Rohan Kulkarni,Nominee Update,2026-12-21,,Open,46.7
+TSK-2121,FAM-1041,Priya Deshmukh,Portfolio Valuation,2026-11-25,2026-11-26,Closed,7.0
+TSK-2122,FAM-1011,Rohan Kulkarni,Capital Gain Statement,2026-12-01,2026-12-02,Closed,32.0
+TSK-2123,FAM-1073,Priya Deshmukh,Portfolio Valuation,2026-12-07,2026-12-08,Closed,4.2
+TSK-2124,FAM-1057,Priya Deshmukh,Portfolio Valuation,2026-12-10,2026-12-11,Closed,13.1
+TSK-2125,FAM-1043,Priya Deshmukh,SIP Modification,2026-11-16,2026-11-17,Closed,6.3
+TSK-2126,FAM-1004,Rohan Kulkarni,SIP Modification,2026-12-11,,Open,55.8
+TSK-2127,FAM-1028,Amit Joshi,Nominee Update,2026-12-06,2026-12-07,Closed,6.4
+TSK-2128,FAM-1057,Priya Deshmukh,KYC / Bank Update,2026-12-04,2026-12-05,Closed,9.5
+TSK-2129,FAM-1050,Priya Deshmukh,Portfolio Valuation,2026-11-21,2026-11-22,Closed,7.5
+TSK-2130,FAM-1017,Priya Deshmukh,Capital Gain Statement,2026-12-02,2026-12-03,Closed,7.9
+TSK-2131,FAM-1086,Rohan Kulkarni,Capital Gain Statement,2026-12-07,2026-12-08,Closed,38.7
+TSK-2132,FAM-1037,Rohan Kulkarni,KYC / Bank Update,2026-12-18,2026-12-20,Closed,54.8
+TSK-2133,FAM-1030,Rohan Kulkarni,Portfolio Valuation,2026-11-19,2026-11-20,Closed,42.3
+TSK-2134,FAM-1019,Priya Deshmukh,Redemption Request,2026-12-22,2026-12-23,Closed,11.7
+TSK-2135,FAM-1030,Rohan Kulkarni,Redemption Request,2026-12-16,,Open,30.5
+TSK-2136,FAM-1025,Rohan Kulkarni,Portfolio Valuation,2026-12-22,2026-12-23,Closed,38.5
+TSK-2137,FAM-1001,Priya Deshmukh,SIP Modification,2026-12-22,2026-12-23,Closed,3.2
+TSK-2138,FAM-1001,Priya Deshmukh,KYC / Bank Update,2026-12-19,,Open,5.9
+TSK-2139,FAM-1008,Rohan Kulkarni,Redemption Request,2026-11-30,,Open,35.0
+TSK-2140,FAM-1063,Rohan Kulkarni,Nominee Update,2026-12-16,,Open,53.9
+TSK-2141,FAM-1055,Rohan Kulkarni,KYC / Bank Update,2026-11-19,,Open,54.6
+TSK-2142,FAM-1068,Amit Joshi,KYC / Bank Update,2026-11-17,2026-11-18,Closed,3.4
+TSK-2143,FAM-1009,Rohan Kulkarni,Capital Gain Statement,2026-12-10,,Open,41.1
+TSK-2144,FAM-1067,Priya Deshmukh,Redemption Request,2026-11-25,2026-11-26,Closed,10.8
+TSK-2145,FAM-1055,Rohan Kulkarni,Nominee Update,2026-11-28,,Open,41.0
+TSK-2146,FAM-1084,Rohan Kulkarni,SIP Modification,2026-11-19,2026-11-21,Closed,51.4
+TSK-2147,FAM-1032,Rohan Kulkarni,KYC / Bank Update,2026-12-04,2026-12-05,Closed,30.9
+TSK-2148,FAM-1024,Priya Deshmukh,SIP Modification,2026-12-03,2026-12-04,Closed,6.4
+TSK-2149,FAM-1050,Priya Deshmukh,KYC / Bank Update,2026-12-26,,Open,4.0
+TSK-2150,FAM-1047,Rohan Kulkarni,Redemption Request,2026-12-22,2026-12-23,Closed,39.1

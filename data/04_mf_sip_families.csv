@@ -1,0 +1,91 @@
+Client_ID,PAN_Masked,Family_Head,RM_Name,Client_Tier,Monthly_SIP_INR,MF_AUM_INR
+FAM-1001,DEMO1001B,Manish Kamble (Demo),Priya Deshmukh,HNI,25000,20500000
+FAM-1002,DEMO1002C,Nitin Shah (Demo),Rohan Kulkarni,Mid-Tier,75000,4300000
+FAM-1003,DEMO1003D,Manish Rao (Demo),Rohan Kulkarni,HNI,25000,9500000
+FAM-1004,DEMO1004E,Pooja Apte (Demo),Rohan Kulkarni,Mid-Tier,50000,4900000
+FAM-1005,DEMO1005F,Swati Khedkar (Demo),Amit Joshi,Mid-Tier,25000,2600000
+FAM-1006,DEMO1006G,Rajesh Bhide (Demo),Priya Deshmukh,Mid-Tier,35000,1500000
+FAM-1007,DEMO1007H,Madhuri Deshpande (Demo),Rohan Kulkarni,HNI,35000,10000000
+FAM-1008,DEMO1008I,Archana Gokhale (Demo),Rohan Kulkarni,Mid-Tier,10000,3600000
+FAM-1009,DEMO1009J,Manish More (Demo),Rohan Kulkarni,Mass Affluent,10000,1000000
+FAM-1010,DEMO1010K,Suresh Apte (Demo),Rohan Kulkarni,Mass Affluent,25000,200000
+FAM-1011,DEMO1011L,Pallavi Deshpande (Demo),Rohan Kulkarni,Mid-Tier,25000,4600000
+FAM-1012,DEMO1012M,Milind Kamble (Demo),Priya Deshmukh,Mass Affluent,50000,700000
+FAM-1013,DEMO1013N,Sneha Bhatt (Demo),Priya Deshmukh,Mid-Tier,50000,4100000
+FAM-1014,DEMO1014O,Aarav Kamble (Demo),Rohan Kulkarni,Mass Affluent,10000,400000
+FAM-1015,DEMO1015P,Sanjay Deshpande (Demo),Priya Deshmukh,Mass Affluent,15000,600000
+FAM-1016,DEMO1016Q,Sachin Bhide (Demo),Priya Deshmukh,Mid-Tier,15000,2100000
+FAM-1017,DEMO1017R,Deepa Mehta (Demo),Priya Deshmukh,Mid-Tier,35000,4500000
+FAM-1018,DEMO1018S,Varsha Patil (Demo),Amit Joshi,Mid-Tier,75000,4300000
+FAM-1019,DEMO1019T,Aarav Deshpande (Demo),Priya Deshmukh,Mass Affluent,15000,600000
+FAM-1020,DEMO1020U,Pooja Kulkarni (Demo),Priya Deshmukh,Mid-Tier,25000,4800000
+FAM-1021,DEMO1021V,Vikram Joshi (Demo),Priya Deshmukh,Mid-Tier,25000,1600000
+FAM-1022,DEMO1022W,Milind Apte (Demo),Amit Joshi,Mass Affluent,75000,400000
+FAM-1023,DEMO1023X,Pallavi Sawant (Demo),Amit Joshi,Mass Affluent,25000,400000
+FAM-1024,DEMO1024Y,Suresh Bhide (Demo),Priya Deshmukh,Mass Affluent,50000,800000
+FAM-1025,DEMO1025Z,Nikhil Apte (Demo),Rohan Kulkarni,Mass Affluent,25000,500000
+FAM-1026,DEMO1026A,Ashish Bhatt (Demo),Rohan Kulkarni,Mid-Tier,15000,5400000
+FAM-1027,DEMO1027B,Vivek Verma (Demo),Rohan Kulkarni,Mid-Tier,75000,4500000
+FAM-1028,DEMO1028C,Kiran Deshpande (Demo),Amit Joshi,Mid-Tier,75000,1600000
+FAM-1029,DEMO1029D,Prashant Patil (Demo),Rohan Kulkarni,Mid-Tier,25000,2600000
+FAM-1030,DEMO1030E,Gaurav Iyer (Demo),Rohan Kulkarni,HNI,35000,22100000
+FAM-1031,DEMO1031F,Ananya Iyer (Demo),Priya Deshmukh,HNI,50000,6800000
+FAM-1032,DEMO1032G,Madhuri Shah (Demo),Rohan Kulkarni,HNI,35000,12000000
+FAM-1033,DEMO1033H,Suresh Sawant (Demo),Rohan Kulkarni,Mid-Tier,25000,2000000
+FAM-1034,DEMO1034I,Sunita Khedkar (Demo),Amit Joshi,Mid-Tier,50000,2700000
+FAM-1035,DEMO1035J,Archana Sawant (Demo),Rohan Kulkarni,Mass Affluent,15000,500000
+FAM-1036,DEMO1036K,Sneha Deshpande (Demo),Amit Joshi,Mid-Tier,35000,3400000
+FAM-1037,DEMO1037L,Swati Gokhale (Demo),Rohan Kulkarni,Mid-Tier,50000,1500000
+FAM-1038,DEMO1038M,Pallavi Deshpande (Demo),Rohan Kulkarni,HNI,15000,14600000
+FAM-1039,DEMO1039N,Archana Deshpande (Demo),Rohan Kulkarni,Mid-Tier,15000,2400000
+FAM-1040,DEMO1040O,Ritu Rao (Demo),Rohan Kulkarni,HNI,75000,10600000
+FAM-1041,DEMO1041P,Suresh Rao (Demo),Priya Deshmukh,Mid-Tier,50000,1600000
+FAM-1042,DEMO1042Q,Kiran Apte (Demo),Priya Deshmukh,HNI,35000,22600000
+FAM-1043,DEMO1043R,Ritu Patil (Demo),Priya Deshmukh,Mass Affluent,10000,500000
+FAM-1044,DEMO1044S,Meera Gokhale (Demo),Rohan Kulkarni,Mid-Tier,75000,2500000
+FAM-1045,DEMO1045T,Madhuri Chavan (Demo),Rohan Kulkarni,Mass Affluent,50000,400000
+FAM-1046,DEMO1046U,Manish Patil (Demo),Amit Joshi,Mass Affluent,15000,600000
+FAM-1047,DEMO1047V,Varsha Rao (Demo),Rohan Kulkarni,Mid-Tier,10000,4700000
+FAM-1048,DEMO1048W,Pallavi Sawant (Demo),Rohan Kulkarni,HNI,35000,13500000
+FAM-1049,DEMO1049X,Nikhil Kulkarni (Demo),Rohan Kulkarni,Mid-Tier,75000,4600000
+FAM-1050,DEMO1050Y,Ananya Shah (Demo),Priya Deshmukh,HNI,50000,20900000
+FAM-1051,DEMO1051Z,Neha Bhide (Demo),Rohan Kulkarni,Mass Affluent,75000,1000000
+FAM-1052,DEMO1052A,Meera Kulkarni (Demo),Amit Joshi,Mass Affluent,25000,300000
+FAM-1053,DEMO1053B,Madhuri Mehta (Demo),Rohan Kulkarni,HNI,75000,7700000
+FAM-1054,DEMO1054C,Pallavi Iyer (Demo),Rohan Kulkarni,Mid-Tier,50000,4800000
+FAM-1055,DEMO1055D,Pooja Khedkar (Demo),Rohan Kulkarni,Mid-Tier,25000,5100000
+FAM-1056,DEMO1056E,Vikram Gokhale (Demo),Priya Deshmukh,Mid-Tier,35000,4800000
+FAM-1057,DEMO1057F,Sanjay Shah (Demo),Priya Deshmukh,Mass Affluent,35000,500000
+FAM-1058,DEMO1058G,Pallavi Shah (Demo),Amit Joshi,Mid-Tier,35000,3700000
+FAM-1059,DEMO1059H,Rajesh Bhatt (Demo),Rohan Kulkarni,Mid-Tier,25000,1600000
+FAM-1060,DEMO1060I,Aarav Rao (Demo),Amit Joshi,Mid-Tier,15000,4800000
+FAM-1061,DEMO1061J,Sneha Joshi (Demo),Rohan Kulkarni,Mid-Tier,50000,4400000
+FAM-1062,DEMO1062K,Suresh Sharma (Demo),Amit Joshi,Mass Affluent,35000,300000
+FAM-1063,DEMO1063L,Nitin Iyer (Demo),Rohan Kulkarni,Mid-Tier,25000,2200000
+FAM-1064,DEMO1064M,Kiran Apte (Demo),Rohan Kulkarni,Mid-Tier,75000,5100000
+FAM-1065,DEMO1065N,Archana Bhide (Demo),Rohan Kulkarni,HNI,50000,20100000
+FAM-1066,DEMO1066O,Kavita Deshpande (Demo),Amit Joshi,Mass Affluent,25000,400000
+FAM-1067,DEMO1067P,Suresh Deshpande (Demo),Priya Deshmukh,Mass Affluent,75000,1000000
+FAM-1068,DEMO1068Q,Rajesh Kamble (Demo),Amit Joshi,Mid-Tier,75000,2500000
+FAM-1069,DEMO1069R,Ashish Shah (Demo),Priya Deshmukh,Mid-Tier,25000,5200000
+FAM-1070,DEMO1070S,Madhuri Kamble (Demo),Amit Joshi,Mid-Tier,15000,2800000
+FAM-1071,DEMO1071T,Nitin Kulkarni (Demo),Rohan Kulkarni,HNI,50000,16800000
+FAM-1072,DEMO1072U,Sachin Kamble (Demo),Amit Joshi,HNI,15000,14500000
+FAM-1073,DEMO1073V,Milind Sharma (Demo),Priya Deshmukh,Mid-Tier,50000,2800000
+FAM-1074,DEMO1074W,Meera Rao (Demo),Rohan Kulkarni,Mid-Tier,25000,3900000
+FAM-1075,DEMO1075X,Ritu Patil (Demo),Rohan Kulkarni,HNI,25000,23600000
+FAM-1076,DEMO1076Y,Nitin Sharma (Demo),Amit Joshi,Mid-Tier,15000,3500000
+FAM-1077,DEMO1077Z,Gaurav Apte (Demo),Amit Joshi,HNI,75000,9200000
+FAM-1078,DEMO1078A,Ananya Bhatt (Demo),Rohan Kulkarni,Mid-Tier,35000,1400000
+FAM-1079,DEMO1079B,Nitin Verma (Demo),Priya Deshmukh,Mid-Tier,25000,2700000
+FAM-1080,DEMO1080C,Pallavi Deshpande (Demo),Amit Joshi,Mid-Tier,35000,4700000
+FAM-1081,DEMO1081D,Nitin Gokhale (Demo),Rohan Kulkarni,Mass Affluent,75000,400000
+FAM-1082,DEMO1082E,Varsha Iyer (Demo),Priya Deshmukh,Mass Affluent,75000,400000
+FAM-1083,DEMO1083F,Nitin Gokhale (Demo),Rohan Kulkarni,HNI,35000,14500000
+FAM-1084,DEMO1084G,Archana Gokhale (Demo),Rohan Kulkarni,Mass Affluent,50000,500000
+FAM-1085,DEMO1085H,Suresh Mehta (Demo),Rohan Kulkarni,Mass Affluent,75000,300000
+FAM-1086,DEMO1086I,Manish Kulkarni (Demo),Rohan Kulkarni,Mass Affluent,10000,500000
+FAM-1087,DEMO1087J,Nikhil Rao (Demo),Rohan Kulkarni,Mid-Tier,35000,2600000
+FAM-1088,DEMO1088K,Pooja Patil (Demo),Rohan Kulkarni,Mid-Tier,75000,3700000
+FAM-1089,DEMO1089L,Prashant Kamble (Demo),Rohan Kulkarni,Mass Affluent,35000,600000
+FAM-1090,DEMO1090M,Deepa Bhide (Demo),Amit Joshi,Mid-Tier,10000,4600000

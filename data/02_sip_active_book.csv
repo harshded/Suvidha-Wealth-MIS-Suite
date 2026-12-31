@@ -1,0 +1,111 @@
+SIP_ID,Client_ID,Family_Head,RM_Name,AMC,Scheme,Monthly_Amount_INR,SIP_Status
+SIP-3001,FAM-1072,Sachin Kamble (Demo),Amit Joshi,Nippon India MF,Nippon India Growth Fund,50000,Active
+SIP-3002,FAM-1086,Manish Kulkarni (Demo),Rohan Kulkarni,Axis Mutual Fund,Axis Bluechip Fund,25000,Active
+SIP-3003,FAM-1046,Manish Patil (Demo),Amit Joshi,ICICI Prudential MF,ICICI Pru Bluechip Fund,15000,Active
+SIP-3004,FAM-1029,Prashant Patil (Demo),Rohan Kulkarni,ICICI Prudential MF,ICICI Pru Equity & Debt,35000,Active
+SIP-3005,FAM-1036,Sneha Deshpande (Demo),Amit Joshi,Parag Parikh MF,Parag Parikh ELSS Tax Saver,5000,Active
+SIP-3006,FAM-1085,Suresh Mehta (Demo),Rohan Kulkarni,Mirae Asset MF,Mirae Asset Large Cap,15000,Active
+SIP-3007,FAM-1040,Ritu Rao (Demo),Rohan Kulkarni,Nippon India MF,Nippon India Multi Cap,5000,Active
+SIP-3008,FAM-1019,Aarav Deshpande (Demo),Priya Deshmukh,Axis Mutual Fund,Axis Bluechip Fund,15000,Active
+SIP-3009,FAM-1004,Pooja Apte (Demo),Rohan Kulkarni,ICICI Prudential MF,ICICI Pru Bluechip Fund,50000,Active
+SIP-3010,FAM-1044,Meera Gokhale (Demo),Rohan Kulkarni,SBI Mutual Fund,SBI Small Cap Fund,25000,Active
+SIP-3011,FAM-1073,Milind Sharma (Demo),Priya Deshmukh,ICICI Prudential MF,ICICI Pru Bluechip Fund,15000,Active
+SIP-3012,FAM-1080,Pallavi Deshpande (Demo),Amit Joshi,HDFC Mutual Fund,HDFC Mid-Cap Opportunities,25000,Active
+SIP-3013,FAM-1055,Pooja Khedkar (Demo),Rohan Kulkarni,Kotak Mahindra MF,Kotak Flexicap Fund,50000,Active
+SIP-3014,FAM-1066,Kavita Deshpande (Demo),Amit Joshi,ICICI Prudential MF,ICICI Pru Equity & Debt,50000,Active
+SIP-3015,FAM-1087,Nikhil Rao (Demo),Rohan Kulkarni,Kotak Mahindra MF,Kotak Flexicap Fund,5000,Active
+SIP-3016,FAM-1077,Gaurav Apte (Demo),Amit Joshi,HDFC Mutual Fund,HDFC Mid-Cap Opportunities,20000,Active
+SIP-3017,FAM-1028,Kiran Deshpande (Demo),Amit Joshi,SBI Mutual Fund,SBI Small Cap Fund,25000,Active
+SIP-3018,FAM-1001,Manish Kamble (Demo),Priya Deshmukh,Kotak Mahindra MF,Kotak Flexicap Fund,15000,Active
+SIP-3019,FAM-1069,Ashish Shah (Demo),Priya Deshmukh,Parag Parikh MF,Parag Parikh ELSS Tax Saver,10000,Active
+SIP-3020,FAM-1006,Rajesh Bhide (Demo),Priya Deshmukh,Axis Mutual Fund,Axis Bluechip Fund,75000,Active
+SIP-3021,FAM-1041,Suresh Rao (Demo),Priya Deshmukh,Axis Mutual Fund,Axis Midcap Fund,50000,Active
+SIP-3022,FAM-1052,Meera Kulkarni (Demo),Amit Joshi,HDFC Mutual Fund,HDFC Balanced Advantage,15000,Active
+SIP-3023,FAM-1080,Pallavi Deshpande (Demo),Amit Joshi,Kotak Mahindra MF,Kotak Flexicap Fund,10000,Active
+SIP-3024,FAM-1014,Aarav Kamble (Demo),Rohan Kulkarni,Parag Parikh MF,Parag Parikh ELSS Tax Saver,50000,Active
+SIP-3025,FAM-1051,Neha Bhide (Demo),Rohan Kulkarni,Mirae Asset MF,Mirae Asset ELSS,20000,Active
+SIP-3026,FAM-1022,Milind Apte (Demo),Amit Joshi,ICICI Prudential MF,ICICI Pru Bluechip Fund,20000,Active
+SIP-3027,FAM-1045,Madhuri Chavan (Demo),Rohan Kulkarni,Nippon India MF,Nippon India Growth Fund,20000,Active
+SIP-3028,FAM-1033,Suresh Sawant (Demo),Rohan Kulkarni,Parag Parikh MF,Parag Parikh Flexi Cap,15000,Active
+SIP-3029,FAM-1084,Archana Gokhale (Demo),Rohan Kulkarni,ICICI Prudential MF,ICICI Pru Bluechip Fund,75000,Active
+SIP-3030,FAM-1073,Milind Sharma (Demo),Priya Deshmukh,Kotak Mahindra MF,Kotak Flexicap Fund,35000,Active
+SIP-3031,FAM-1009,Manish More (Demo),Rohan Kulkarni,Kotak Mahindra MF,Kotak Flexicap Fund,25000,Active
+SIP-3032,FAM-1076,Nitin Sharma (Demo),Amit Joshi,HDFC Mutual Fund,HDFC Balanced Advantage,10000,Active
+SIP-3033,FAM-1058,Pallavi Shah (Demo),Amit Joshi,HDFC Mutual Fund,HDFC Mid-Cap Opportunities,35000,Active
+SIP-3034,FAM-1010,Suresh Apte (Demo),Rohan Kulkarni,ICICI Prudential MF,ICICI Pru Equity & Debt,75000,Active
+SIP-3035,FAM-1006,Rajesh Bhide (Demo),Priya Deshmukh,Kotak Mahindra MF,Kotak Emerging Equity,35000,Active
+SIP-3036,FAM-1065,Archana Bhide (Demo),Rohan Kulkarni,SBI Mutual Fund,SBI Contra Fund,75000,Active
+SIP-3037,FAM-1044,Meera Gokhale (Demo),Rohan Kulkarni,ICICI Prudential MF,ICICI Pru Bluechip Fund,5000,Active
+SIP-3038,FAM-1057,Sanjay Shah (Demo),Priya Deshmukh,Kotak Mahindra MF,Kotak Emerging Equity,35000,Active
+SIP-3039,FAM-1037,Swati Gokhale (Demo),Rohan Kulkarni,Axis Mutual Fund,Axis Midcap Fund,35000,Active
+SIP-3040,FAM-1007,Madhuri Deshpande (Demo),Rohan Kulkarni,Nippon India MF,Nippon India Growth Fund,35000,Active
+SIP-3041,FAM-1087,Nikhil Rao (Demo),Rohan Kulkarni,Axis Mutual Fund,Axis Midcap Fund,25000,Active
+SIP-3042,FAM-1085,Suresh Mehta (Demo),Rohan Kulkarni,SBI Mutual Fund,SBI Small Cap Fund,10000,Active
+SIP-3043,FAM-1019,Aarav Deshpande (Demo),Priya Deshmukh,Nippon India MF,Nippon India Multi Cap,50000,Active
+SIP-3044,FAM-1011,Pallavi Deshpande (Demo),Rohan Kulkarni,Mirae Asset MF,Mirae Asset ELSS,35000,Active
+SIP-3045,FAM-1086,Manish Kulkarni (Demo),Rohan Kulkarni,ICICI Prudential MF,ICICI Pru Equity & Debt,35000,Active
+SIP-3046,FAM-1040,Ritu Rao (Demo),Rohan Kulkarni,SBI Mutual Fund,SBI Contra Fund,35000,Paused
+SIP-3047,FAM-1063,Nitin Iyer (Demo),Rohan Kulkarni,Parag Parikh MF,Parag Parikh Flexi Cap,15000,Active
+SIP-3048,FAM-1038,Pallavi Deshpande (Demo),Rohan Kulkarni,ICICI Prudential MF,ICICI Pru Bluechip Fund,35000,Active
+SIP-3049,FAM-1080,Pallavi Deshpande (Demo),Amit Joshi,SBI Mutual Fund,SBI Small Cap Fund,15000,Active
+SIP-3050,FAM-1089,Prashant Kamble (Demo),Rohan Kulkarni,SBI Mutual Fund,SBI Small Cap Fund,5000,Active
+SIP-3051,FAM-1087,Nikhil Rao (Demo),Rohan Kulkarni,Parag Parikh MF,Parag Parikh ELSS Tax Saver,25000,Active
+SIP-3052,FAM-1058,Pallavi Shah (Demo),Amit Joshi,Parag Parikh MF,Parag Parikh Flexi Cap,25000,Paused
+SIP-3053,FAM-1061,Sneha Joshi (Demo),Rohan Kulkarni,Parag Parikh MF,Parag Parikh ELSS Tax Saver,75000,Active
+SIP-3054,FAM-1037,Swati Gokhale (Demo),Rohan Kulkarni,Axis Mutual Fund,Axis Midcap Fund,15000,Active
+SIP-3055,FAM-1078,Ananya Bhatt (Demo),Rohan Kulkarni,SBI Mutual Fund,SBI Small Cap Fund,5000,Active
+SIP-3056,FAM-1048,Pallavi Sawant (Demo),Rohan Kulkarni,ICICI Prudential MF,ICICI Pru Bluechip Fund,25000,Active
+SIP-3057,FAM-1021,Vikram Joshi (Demo),Priya Deshmukh,Mirae Asset MF,Mirae Asset ELSS,15000,Active
+SIP-3058,FAM-1012,Milind Kamble (Demo),Priya Deshmukh,Parag Parikh MF,Parag Parikh ELSS Tax Saver,35000,Paused
+SIP-3059,FAM-1054,Pallavi Iyer (Demo),Rohan Kulkarni,HDFC Mutual Fund,HDFC Balanced Advantage,35000,Active
+SIP-3060,FAM-1011,Pallavi Deshpande (Demo),Rohan Kulkarni,Nippon India MF,Nippon India Growth Fund,5000,Active
+SIP-3061,FAM-1013,Sneha Bhatt (Demo),Priya Deshmukh,Nippon India MF,Nippon India Growth Fund,15000,Active
+SIP-3062,FAM-1061,Sneha Joshi (Demo),Rohan Kulkarni,SBI Mutual Fund,SBI Small Cap Fund,75000,Active
+SIP-3063,FAM-1011,Pallavi Deshpande (Demo),Rohan Kulkarni,HDFC Mutual Fund,HDFC Balanced Advantage,20000,Active
+SIP-3064,FAM-1071,Nitin Kulkarni (Demo),Rohan Kulkarni,Axis Mutual Fund,Axis Bluechip Fund,25000,Active
+SIP-3065,FAM-1016,Sachin Bhide (Demo),Priya Deshmukh,HDFC Mutual Fund,HDFC Mid-Cap Opportunities,50000,Active
+SIP-3066,FAM-1080,Pallavi Deshpande (Demo),Amit Joshi,Kotak Mahindra MF,Kotak Emerging Equity,10000,Active
+SIP-3067,FAM-1064,Kiran Apte (Demo),Rohan Kulkarni,HDFC Mutual Fund,HDFC Mid-Cap Opportunities,15000,Active
+SIP-3068,FAM-1001,Manish Kamble (Demo),Priya Deshmukh,Nippon India MF,Nippon India Growth Fund,50000,Active
+SIP-3069,FAM-1086,Manish Kulkarni (Demo),Rohan Kulkarni,ICICI Prudential MF,ICICI Pru Equity & Debt,10000,Paused
+SIP-3070,FAM-1070,Madhuri Kamble (Demo),Amit Joshi,HDFC Mutual Fund,HDFC Balanced Advantage,75000,Active
+SIP-3071,FAM-1050,Ananya Shah (Demo),Priya Deshmukh,Nippon India MF,Nippon India Multi Cap,5000,Active
+SIP-3072,FAM-1009,Manish More (Demo),Rohan Kulkarni,Nippon India MF,Nippon India Growth Fund,10000,Active
+SIP-3073,FAM-1043,Ritu Patil (Demo),Priya Deshmukh,SBI Mutual Fund,SBI Contra Fund,35000,Active
+SIP-3074,FAM-1083,Nitin Gokhale (Demo),Rohan Kulkarni,SBI Mutual Fund,SBI Small Cap Fund,75000,Active
+SIP-3075,FAM-1018,Varsha Patil (Demo),Amit Joshi,ICICI Prudential MF,ICICI Pru Equity & Debt,5000,Active
+SIP-3076,FAM-1006,Rajesh Bhide (Demo),Priya Deshmukh,Parag Parikh MF,Parag Parikh Flexi Cap,35000,Paused
+SIP-3077,FAM-1066,Kavita Deshpande (Demo),Amit Joshi,Axis Mutual Fund,Axis Midcap Fund,25000,Active
+SIP-3078,FAM-1083,Nitin Gokhale (Demo),Rohan Kulkarni,Parag Parikh MF,Parag Parikh ELSS Tax Saver,35000,Active
+SIP-3079,FAM-1007,Madhuri Deshpande (Demo),Rohan Kulkarni,Nippon India MF,Nippon India Multi Cap,10000,Active
+SIP-3080,FAM-1056,Vikram Gokhale (Demo),Priya Deshmukh,Axis Mutual Fund,Axis Midcap Fund,50000,Active
+SIP-3081,FAM-1024,Suresh Bhide (Demo),Priya Deshmukh,Kotak Mahindra MF,Kotak Flexicap Fund,35000,Active
+SIP-3082,FAM-1067,Suresh Deshpande (Demo),Priya Deshmukh,Mirae Asset MF,Mirae Asset Large Cap,50000,Active
+SIP-3083,FAM-1078,Ananya Bhatt (Demo),Rohan Kulkarni,SBI Mutual Fund,SBI Small Cap Fund,35000,Active
+SIP-3084,FAM-1042,Kiran Apte (Demo),Priya Deshmukh,Mirae Asset MF,Mirae Asset ELSS,75000,Active
+SIP-3085,FAM-1055,Pooja Khedkar (Demo),Rohan Kulkarni,SBI Mutual Fund,SBI Small Cap Fund,35000,Active
+SIP-3086,FAM-1046,Manish Patil (Demo),Amit Joshi,Axis Mutual Fund,Axis Midcap Fund,5000,Active
+SIP-3087,FAM-1082,Varsha Iyer (Demo),Priya Deshmukh,Axis Mutual Fund,Axis Midcap Fund,15000,Paused
+SIP-3088,FAM-1019,Aarav Deshpande (Demo),Priya Deshmukh,Kotak Mahindra MF,Kotak Emerging Equity,15000,Active
+SIP-3089,FAM-1083,Nitin Gokhale (Demo),Rohan Kulkarni,Nippon India MF,Nippon India Multi Cap,50000,Paused
+SIP-3090,FAM-1005,Swati Khedkar (Demo),Amit Joshi,SBI Mutual Fund,SBI Small Cap Fund,35000,Active
+SIP-3091,FAM-1010,Suresh Apte (Demo),Rohan Kulkarni,SBI Mutual Fund,SBI Small Cap Fund,50000,Active
+SIP-3092,FAM-1036,Sneha Deshpande (Demo),Amit Joshi,Parag Parikh MF,Parag Parikh Flexi Cap,5000,Active
+SIP-3093,FAM-1064,Kiran Apte (Demo),Rohan Kulkarni,Axis Mutual Fund,Axis Bluechip Fund,25000,Active
+SIP-3094,FAM-1058,Pallavi Shah (Demo),Amit Joshi,Parag Parikh MF,Parag Parikh ELSS Tax Saver,75000,Active
+SIP-3095,FAM-1018,Varsha Patil (Demo),Amit Joshi,ICICI Prudential MF,ICICI Pru Equity & Debt,15000,Active
+SIP-3096,FAM-1057,Sanjay Shah (Demo),Priya Deshmukh,ICICI Prudential MF,ICICI Pru Equity & Debt,35000,Active
+SIP-3097,FAM-1071,Nitin Kulkarni (Demo),Rohan Kulkarni,Mirae Asset MF,Mirae Asset ELSS,15000,Active
+SIP-3098,FAM-1090,Deepa Bhide (Demo),Amit Joshi,SBI Mutual Fund,SBI Small Cap Fund,20000,Active
+SIP-3099,FAM-1026,Ashish Bhatt (Demo),Rohan Kulkarni,SBI Mutual Fund,SBI Contra Fund,75000,Active
+SIP-3100,FAM-1071,Nitin Kulkarni (Demo),Rohan Kulkarni,Nippon India MF,Nippon India Multi Cap,15000,Active
+SIP-3101,FAM-1012,Milind Kamble (Demo),Priya Deshmukh,ICICI Prudential MF,ICICI Pru Equity & Debt,50000,Paused
+SIP-3102,FAM-1062,Suresh Sharma (Demo),Amit Joshi,Axis Mutual Fund,Axis Midcap Fund,10000,Active
+SIP-3103,FAM-1041,Suresh Rao (Demo),Priya Deshmukh,ICICI Prudential MF,ICICI Pru Equity & Debt,75000,Active
+SIP-3104,FAM-1045,Madhuri Chavan (Demo),Rohan Kulkarni,SBI Mutual Fund,SBI Contra Fund,15000,Active
+SIP-3105,FAM-1008,Archana Gokhale (Demo),Rohan Kulkarni,ICICI Prudential MF,ICICI Pru Bluechip Fund,25000,Active
+SIP-3106,FAM-1042,Kiran Apte (Demo),Priya Deshmukh,Parag Parikh MF,Parag Parikh ELSS Tax Saver,25000,Active
+SIP-3107,FAM-1033,Suresh Sawant (Demo),Rohan Kulkarni,Parag Parikh MF,Parag Parikh ELSS Tax Saver,15000,Active
+SIP-3108,FAM-1079,Nitin Verma (Demo),Priya Deshmukh,ICICI Prudential MF,ICICI Pru Bluechip Fund,15000,Active
+SIP-3109,FAM-1080,Pallavi Deshpande (Demo),Amit Joshi,Nippon India MF,Nippon India Growth Fund,5000,Active
+SIP-3110,FAM-1083,Nitin Gokhale (Demo),Rohan Kulkarni,Mirae Asset MF,Mirae Asset Large Cap,50000,Active

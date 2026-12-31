@@ -1,0 +1,35 @@
+Bounce_ID,SIP_ID,Bounce_Date,Bounce_Reason,Consecutive_Bounces,Followup_Status
+BNC-4001,SIP-3004,2026-12-29,Insufficient Funds,1,Pending Call
+BNC-4002,SIP-3067,2026-12-28,Account Frozen / Dormant,1,Pending Call
+BNC-4003,SIP-3086,2026-12-30,Bank Technical Error,3,Resolved
+BNC-4004,SIP-3074,2026-12-30,Bank Technical Error,2,Pending Call
+BNC-4005,SIP-3038,2026-12-28,Account Frozen / Dormant,2,Pending Call
+BNC-4006,SIP-3090,2026-12-28,NACH Mandate Pending,1,Resolved
+BNC-4007,SIP-3039,2026-12-29,Insufficient Funds,1,Pending Call
+BNC-4008,SIP-3065,2026-12-25,NACH Mandate Pending,2,Pending Call
+BNC-4009,SIP-3032,2026-12-25,Insufficient Funds,2,Pending Call
+BNC-4010,SIP-3095,2026-12-29,Bank Technical Error,1,Pending Call
+BNC-4011,SIP-3054,2026-12-27,NACH Mandate Pending,1,Pending Call
+BNC-4012,SIP-3104,2026-12-28,NACH Mandate Pending,1,Callback Scheduled
+BNC-4013,SIP-3062,2026-12-27,NACH Mandate Pending,1,Pending Call
+BNC-4014,SIP-3010,2026-12-28,Insufficient Funds,3,Resolved
+BNC-4015,SIP-3008,2026-12-29,Bank Technical Error,2,Pending Call
+BNC-4016,SIP-3021,2026-12-27,Insufficient Funds,2,Pending Call
+BNC-4017,SIP-3060,2026-12-25,Insufficient Funds,2,Pending Call
+BNC-4018,SIP-3056,2026-12-27,Insufficient Funds,2,Resolved
+BNC-4019,SIP-3103,2026-12-28,Debit Limit Exceeded,1,Callback Scheduled
+BNC-4020,SIP-3063,2026-12-29,NACH Mandate Pending,1,Pending Call
+BNC-4021,SIP-3027,2026-12-27,Insufficient Funds,1,Callback Scheduled
+BNC-4022,SIP-3044,2026-12-26,Insufficient Funds,1,Pending Call
+BNC-4023,SIP-3083,2026-12-26,Account Frozen / Dormant,1,Callback Scheduled
+BNC-4024,SIP-3019,2026-12-29,Debit Limit Exceeded,2,Callback Scheduled
+BNC-4025,SIP-3041,2026-12-27,Insufficient Funds,2,Pending Call
+BNC-4026,SIP-3085,2026-12-27,NACH Mandate Pending,1,Callback Scheduled
+BNC-4027,SIP-3045,2026-12-30,Bank Technical Error,3,Pending Call
+BNC-4028,SIP-3099,2026-12-26,Insufficient Funds,2,Pending Call
+BNC-4029,SIP-3017,2026-12-30,Insufficient Funds,1,Pending Call
+BNC-4030,SIP-3049,2026-12-27,Account Frozen / Dormant,2,Resolved
+BNC-4031,SIP-3070,2026-12-31,Bank Technical Error,2,Pending Call
+BNC-4032,SIP-3014,2026-12-26,Insufficient Funds,2,Pending Call
+BNC-4033,SIP-3082,2026-12-28,Account Frozen / Dormant,3,Pending Call
+BNC-4034,SIP-3031,2026-12-25,Account Frozen / Dormant,1,Callback Scheduled

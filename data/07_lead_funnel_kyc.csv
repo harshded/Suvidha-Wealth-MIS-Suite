@@ -1,0 +1,86 @@
+Lead_ID,Prospect_Name,RM_Name,Lead_Source,Current_Stage,Proposal_Date,KYC_Approved_Date,Closed_Date,Expected_AUM_INR
+LD-8001,Archana Bhatt (Prospect),Priya Deshmukh,Existing Client Referral,KYC / NACH Pending,2026-10-19,,,5000000
+LD-8002,Ananya Patil (Prospect),Amit Joshi,Website Inquiry,KYC / NACH Pending,2026-11-13,,,2000000
+LD-8003,Ashish Verma (Prospect),Rohan Kulkarni,CA / Tax Partner Referral,Invested / Closed,2026-10-28,2026-11-03,2026-11-09,5000000
+LD-8004,Meera Joshi (Prospect),Priya Deshmukh,Walk-in / Pune Office,KYC Approved,2026-11-29,2026-12-04,,800000
+LD-8005,Suresh Apte (Prospect),Amit Joshi,Website Inquiry,Invested / Closed,2026-12-08,2026-12-10,2026-12-14,1200000
+LD-8006,Kiran Sharma (Prospect),Rohan Kulkarni,Existing Client Referral,KYC Approved,2026-11-21,2026-11-29,,300000
+LD-8007,Varsha More (Prospect),Rohan Kulkarni,Website Inquiry,Proposal Shared,2026-12-17,,,5000000
+LD-8008,Archana Shah (Prospect),Priya Deshmukh,CA / Tax Partner Referral,KYC / NACH Pending,2026-11-08,,,300000
+LD-8009,Sanjay Mehta (Prospect),Rohan Kulkarni,Corporate Workshop,Proposal Shared,2026-12-15,,,5000000
+LD-8010,Nitin Nair (Prospect),Priya Deshmukh,Website Inquiry,KYC / NACH Pending,2026-11-09,,,500000
+LD-8011,Ritu Patil (Prospect),Rohan Kulkarni,Existing Client Referral,Proposal Shared,2026-10-17,,,1200000
+LD-8012,Pallavi Shah (Prospect),Priya Deshmukh,Corporate Workshop,KYC / NACH Pending,2026-11-22,,,300000
+LD-8013,Kavita Patil (Prospect),Amit Joshi,CA / Tax Partner Referral,Invested / Closed,2026-11-04,2026-11-10,2026-11-16,800000
+LD-8014,Neha Kulkarni (Prospect),Amit Joshi,Website Inquiry,KYC / NACH Pending,2026-10-19,,,1200000
+LD-8015,Sneha Mehta (Prospect),Amit Joshi,CA / Tax Partner Referral,Proposal Shared,2026-10-19,,,300000
+LD-8016,Milind Nair (Prospect),Priya Deshmukh,Corporate Workshop,KYC Approved,2026-11-27,2026-12-04,,3500000
+LD-8017,Sachin Joshi (Prospect),Amit Joshi,Walk-in / Pune Office,Proposal Shared,2026-10-29,,,3500000
+LD-8018,Ananya Mehta (Prospect),Rohan Kulkarni,Website Inquiry,KYC Approved,2026-12-19,2026-12-23,,300000
+LD-8019,Swati Chavan (Prospect),Priya Deshmukh,Corporate Workshop,KYC / NACH Pending,2026-11-24,,,800000
+LD-8020,Pallavi Deshpande (Prospect),Priya Deshmukh,CA / Tax Partner Referral,KYC / NACH Pending,2026-12-21,,,1200000
+LD-8021,Madhuri Joshi (Prospect),Rohan Kulkarni,Website Inquiry,Invested / Closed,2026-12-15,2026-12-18,2026-12-24,5000000
+LD-8022,Vikram Bhatt (Prospect),Amit Joshi,Corporate Workshop,New Lead,2026-11-15,,,2000000
+LD-8023,Pooja Sharma (Prospect),Priya Deshmukh,Corporate Workshop,Invested / Closed,2026-12-20,2026-12-23,2026-12-28,1200000
+LD-8024,Pallavi Verma (Prospect),Amit Joshi,Existing Client Referral,Invested / Closed,2026-11-16,2026-11-19,2026-11-22,3500000
+LD-8025,Aarav Khedkar (Prospect),Priya Deshmukh,CA / Tax Partner Referral,KYC / NACH Pending,2026-12-08,,,300000
+LD-8026,Nikhil Verma (Prospect),Priya Deshmukh,Walk-in / Pune Office,KYC / NACH Pending,2026-12-13,,,800000
+LD-8027,Meera Iyer (Prospect),Priya Deshmukh,CA / Tax Partner Referral,KYC Approved,2026-10-19,2026-10-22,,500000
+LD-8028,Archana Khedkar (Prospect),Amit Joshi,Existing Client Referral,Proposal Shared,2026-11-30,,,3500000
+LD-8029,Kavita Joshi (Prospect),Amit Joshi,Website Inquiry,Invested / Closed,2026-10-25,2026-10-31,2026-11-01,3500000
+LD-8030,Pallavi Iyer (Prospect),Rohan Kulkarni,Existing Client Referral,Invested / Closed,2026-10-22,2026-10-30,2026-11-01,800000
+LD-8031,Neha Rao (Prospect),Rohan Kulkarni,Website Inquiry,New Lead,2026-11-29,,,800000
+LD-8032,Gaurav Verma (Prospect),Priya Deshmukh,Website Inquiry,Proposal Shared,2026-12-04,,,2000000
+LD-8033,Archana Iyer (Prospect),Amit Joshi,Corporate Workshop,Proposal Shared,2026-11-13,,,500000
+LD-8034,Kiran Rao (Prospect),Rohan Kulkarni,Website Inquiry,Proposal Shared,2026-11-11,,,1200000
+LD-8035,Vivek More (Prospect),Amit Joshi,Existing Client Referral,KYC / NACH Pending,2026-12-10,,,500000
+LD-8036,Sunita Joshi (Prospect),Amit Joshi,Existing Client Referral,Invested / Closed,2026-12-06,2026-12-09,2026-12-12,2000000
+LD-8037,Manish Khedkar (Prospect),Amit Joshi,Walk-in / Pune Office,Invested / Closed,2026-12-20,2026-12-26,2026-12-31,5000000
+LD-8038,Milind Sharma (Prospect),Amit Joshi,Website Inquiry,KYC / NACH Pending,2026-10-24,,,3500000
+LD-8039,Sanjay Joshi (Prospect),Priya Deshmukh,Corporate Workshop,Invested / Closed,2026-11-16,2026-11-21,2026-11-26,500000
+LD-8040,Archana More (Prospect),Rohan Kulkarni,Walk-in / Pune Office,New Lead,2026-11-23,,,5000000
+LD-8041,Gaurav Khedkar (Prospect),Amit Joshi,Walk-in / Pune Office,New Lead,2026-12-03,,,500000
+LD-8042,Pooja Sawant (Prospect),Amit Joshi,Walk-in / Pune Office,KYC / NACH Pending,2026-11-08,,,300000
+LD-8043,Nikhil Bhide (Prospect),Rohan Kulkarni,Website Inquiry,KYC / NACH Pending,2026-12-18,,,3500000
+LD-8044,Sneha Bhide (Prospect),Priya Deshmukh,Website Inquiry,Invested / Closed,2026-12-18,2026-12-25,2026-12-28,300000
+LD-8045,Vivek Chavan (Prospect),Amit Joshi,Website Inquiry,Proposal Shared,2026-12-01,,,1200000
+LD-8046,Varsha Iyer (Prospect),Priya Deshmukh,CA / Tax Partner Referral,Invested / Closed,2026-12-14,2026-12-18,2026-12-22,2000000
+LD-8047,Aarav Bhide (Prospect),Priya Deshmukh,Walk-in / Pune Office,Invested / Closed,2026-11-09,2026-11-14,2026-11-19,1200000
+LD-8048,Suresh Nair (Prospect),Priya Deshmukh,Walk-in / Pune Office,Proposal Shared,2026-10-19,,,3500000
+LD-8049,Pooja Gokhale (Prospect),Rohan Kulkarni,Website Inquiry,KYC / NACH Pending,2026-12-08,,,3500000
+LD-8050,Nikhil Khedkar (Prospect),Amit Joshi,Walk-in / Pune Office,KYC / NACH Pending,2026-10-23,,,1200000
+LD-8051,Rajesh Khedkar (Prospect),Priya Deshmukh,CA / Tax Partner Referral,KYC / NACH Pending,2026-11-22,,,300000
+LD-8052,Ananya Mehta (Prospect),Rohan Kulkarni,Website Inquiry,KYC Approved,2026-12-18,2026-12-23,,2000000
+LD-8053,Gaurav Patil (Prospect),Amit Joshi,Website Inquiry,KYC / NACH Pending,2026-11-02,,,2000000
+LD-8054,Neha Mehta (Prospect),Amit Joshi,Walk-in / Pune Office,Proposal Shared,2026-10-24,,,5000000
+LD-8055,Sanjay Kamble (Prospect),Amit Joshi,Walk-in / Pune Office,KYC Approved,2026-11-30,2026-12-07,,2000000
+LD-8056,Gaurav Joshi (Prospect),Amit Joshi,Walk-in / Pune Office,Proposal Shared,2026-10-26,,,2000000
+LD-8057,Sanjay Bhide (Prospect),Rohan Kulkarni,Corporate Workshop,New Lead,2026-12-21,,,500000
+LD-8058,Shruti Kulkarni (Prospect),Amit Joshi,CA / Tax Partner Referral,KYC Approved,2026-12-01,2026-12-07,,1200000
+LD-8059,Rajesh More (Prospect),Priya Deshmukh,CA / Tax Partner Referral,New Lead,2026-10-23,,,3500000
+LD-8060,Madhuri Kulkarni (Prospect),Amit Joshi,CA / Tax Partner Referral,Invested / Closed,2026-10-29,2026-11-03,2026-11-06,2000000
+LD-8061,Gaurav Khedkar (Prospect),Priya Deshmukh,Existing Client Referral,Invested / Closed,2026-10-23,2026-10-28,2026-10-31,5000000
+LD-8062,Vikram Bhatt (Prospect),Priya Deshmukh,CA / Tax Partner Referral,Proposal Shared,2026-11-24,,,5000000
+LD-8063,Ashish Patil (Prospect),Amit Joshi,CA / Tax Partner Referral,KYC / NACH Pending,2026-11-29,,,300000
+LD-8064,Nikhil Shah (Prospect),Priya Deshmukh,Corporate Workshop,KYC / NACH Pending,2026-11-05,,,3500000
+LD-8065,Madhuri Apte (Prospect),Rohan Kulkarni,Corporate Workshop,New Lead,2026-11-21,,,800000
+LD-8066,Swati Apte (Prospect),Priya Deshmukh,CA / Tax Partner Referral,KYC Approved,2026-11-03,2026-11-06,,5000000
+LD-8067,Kavita Khedkar (Prospect),Priya Deshmukh,Website Inquiry,KYC / NACH Pending,2026-10-23,,,800000
+LD-8068,Madhuri Deshpande (Prospect),Amit Joshi,Walk-in / Pune Office,KYC / NACH Pending,2026-12-06,,,5000000
+LD-8069,Sanjay Chavan (Prospect),Priya Deshmukh,Website Inquiry,KYC Approved,2026-12-03,2026-12-06,,300000
+LD-8070,Vivek Patil (Prospect),Amit Joshi,Existing Client Referral,KYC Approved,2026-12-17,2026-12-22,,500000
+LD-8071,Vikram Kamble (Prospect),Amit Joshi,Walk-in / Pune Office,KYC / NACH Pending,2026-10-29,,,300000
+LD-8072,Kavita More (Prospect),Rohan Kulkarni,Existing Client Referral,KYC Approved,2026-11-04,2026-11-15,,1200000
+LD-8073,Madhuri Bhide (Prospect),Amit Joshi,Website Inquiry,Invested / Closed,2026-10-21,2026-10-23,2026-10-25,1200000
+LD-8074,Meera Kulkarni (Prospect),Rohan Kulkarni,Website Inquiry,Invested / Closed,2026-10-19,2026-10-25,2026-10-30,2000000
+LD-8075,Suresh Chavan (Prospect),Rohan Kulkarni,Website Inquiry,New Lead,2026-12-03,,,300000
+LD-8076,Aarav Joshi (Prospect),Priya Deshmukh,Existing Client Referral,KYC / NACH Pending,2026-11-28,,,2000000
+LD-8077,Shruti Nair (Prospect),Priya Deshmukh,Corporate Workshop,Invested / Closed,2026-11-09,2026-11-13,2026-11-15,800000
+LD-8078,Swati Bhide (Prospect),Amit Joshi,Existing Client Referral,KYC / NACH Pending,2026-11-20,,,500000
+LD-8079,Archana Bhide (Prospect),Priya Deshmukh,Website Inquiry,KYC / NACH Pending,2026-11-10,,,300000
+LD-8080,Gaurav Sawant (Prospect),Amit Joshi,Walk-in / Pune Office,Invested / Closed,2026-11-21,2026-11-26,2026-11-30,3500000
+LD-8081,Madhuri Patil (Prospect),Amit Joshi,Corporate Workshop,Invested / Closed,2026-10-26,2026-10-31,2026-11-05,3500000
+LD-8082,Ashish Iyer (Prospect),Rohan Kulkarni,Website Inquiry,New Lead,2026-11-25,,,3500000
+LD-8083,Sachin Kamble (Prospect),Priya Deshmukh,Walk-in / Pune Office,Proposal Shared,2026-12-22,,,3500000
+LD-8084,Ritu Mehta (Prospect),Rohan Kulkarni,Corporate Workshop,KYC / NACH Pending,2026-11-10,,,300000
+LD-8085,Sunita Nair (Prospect),Rohan Kulkarni,Corporate Workshop,Proposal Shared,2026-11-19,,,500000

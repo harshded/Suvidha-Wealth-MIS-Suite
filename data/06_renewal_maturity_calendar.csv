@@ -1,0 +1,76 @@
+Event_ID,Client_ID,Family_Head,RM_Name,Event_Type,Product_Provider,Amount_INR,Due_Date,Followup_Status
+EVT-7001,FAM-1032,Madhuri Shah (Demo),Rohan Kulkarni,Insurance Renewal,ICICI Prudential Life,65000,2026-12-28,Contacted
+EVT-7002,FAM-1053,Madhuri Mehta (Demo),Rohan Kulkarni,Insurance Renewal,Max Life Insurance,110000,2027-03-14,Pending
+EVT-7003,FAM-1029,Prashant Patil (Demo),Rohan Kulkarni,FD Maturity,Bajaj Finance FD,500000,2026-12-24,Renewed / Reinvested
+EVT-7004,FAM-1044,Meera Gokhale (Demo),Rohan Kulkarni,FD Maturity,Bajaj Finance FD,1000000,2027-01-06,Renewed / Reinvested
+EVT-7005,FAM-1056,Vikram Gokhale (Demo),Priya Deshmukh,Redemption / Dividend Idle Cash,Parag Parikh MF,400000,2026-12-25,Pending
+EVT-7006,FAM-1053,Madhuri Mehta (Demo),Rohan Kulkarni,Insurance Renewal,Star Health,65000,2027-01-22,Contacted
+EVT-7007,FAM-1020,Pooja Kulkarni (Demo),Priya Deshmukh,FD Maturity,Mahindra Finance FD,200000,2027-01-14,Pending
+EVT-7008,FAM-1011,Pallavi Deshpande (Demo),Rohan Kulkarni,Insurance Renewal,HDFC ERGO Health,42000,2027-02-25,Pending
+EVT-7009,FAM-1050,Ananya Shah (Demo),Priya Deshmukh,FD Maturity,Mahindra Finance FD,750000,2027-01-12,Pending
+EVT-7010,FAM-1073,Milind Sharma (Demo),Priya Deshmukh,FD Maturity,Bajaj Finance FD,1000000,2027-01-03,Pending
+EVT-7011,FAM-1050,Ananya Shah (Demo),Priya Deshmukh,Redemption / Dividend Idle Cash,ICICI Prudential MF,250000,2027-02-21,Pending
+EVT-7012,FAM-1051,Neha Bhide (Demo),Rohan Kulkarni,Redemption / Dividend Idle Cash,Kotak Mahindra MF,250000,2027-03-30,Pending
+EVT-7013,FAM-1023,Pallavi Sawant (Demo),Amit Joshi,Redemption / Dividend Idle Cash,Axis Mutual Fund,125000,2026-12-25,Renewed / Reinvested
+EVT-7014,FAM-1026,Ashish Bhatt (Demo),Rohan Kulkarni,Redemption / Dividend Idle Cash,Axis Mutual Fund,125000,2027-03-10,Pending
+EVT-7015,FAM-1071,Nitin Kulkarni (Demo),Rohan Kulkarni,FD Maturity,PNB Housing Finance FD,1000000,2027-03-31,Pending
+EVT-7016,FAM-1015,Sanjay Deshpande (Demo),Priya Deshmukh,FD Maturity,Mahindra Finance FD,1000000,2027-04-07,Pending
+EVT-7017,FAM-1069,Ashish Shah (Demo),Priya Deshmukh,Redemption / Dividend Idle Cash,Mirae Asset MF,600000,2027-02-12,Pending
+EVT-7018,FAM-1052,Meera Kulkarni (Demo),Amit Joshi,FD Maturity,Mahindra Finance FD,200000,2027-02-12,Pending
+EVT-7019,FAM-1048,Pallavi Sawant (Demo),Rohan Kulkarni,FD Maturity,Shriram Finance FD,1500000,2027-03-28,Pending
+EVT-7020,FAM-1018,Varsha Patil (Demo),Amit Joshi,FD Maturity,Shriram Finance FD,1000000,2027-03-12,Pending
+EVT-7021,FAM-1057,Sanjay Shah (Demo),Priya Deshmukh,FD Maturity,Shriram Finance FD,200000,2027-03-26,Pending
+EVT-7022,FAM-1009,Manish More (Demo),Rohan Kulkarni,FD Maturity,Shriram Finance FD,200000,2027-03-29,Pending
+EVT-7023,FAM-1008,Archana Gokhale (Demo),Rohan Kulkarni,FD Maturity,Bajaj Finance FD,750000,2027-01-02,Contacted
+EVT-7024,FAM-1088,Pooja Patil (Demo),Rohan Kulkarni,FD Maturity,Mahindra Finance FD,750000,2027-04-12,Pending
+EVT-7025,FAM-1045,Madhuri Chavan (Demo),Rohan Kulkarni,FD Maturity,ICICI Home Finance FD,750000,2027-01-24,Pending
+EVT-7026,FAM-1028,Kiran Deshpande (Demo),Amit Joshi,Redemption / Dividend Idle Cash,SBI Mutual Fund,125000,2027-02-06,Pending
+EVT-7027,FAM-1083,Nitin Gokhale (Demo),Rohan Kulkarni,FD Maturity,PNB Housing Finance FD,1500000,2027-03-21,Pending
+EVT-7028,FAM-1049,Nikhil Kulkarni (Demo),Rohan Kulkarni,Redemption / Dividend Idle Cash,HDFC Mutual Fund,600000,2027-02-06,Pending
+EVT-7029,FAM-1066,Kavita Deshpande (Demo),Amit Joshi,Redemption / Dividend Idle Cash,Nippon India MF,125000,2027-01-18,Pending
+EVT-7030,FAM-1036,Sneha Deshpande (Demo),Amit Joshi,Insurance Renewal,HDFC Life,110000,2027-01-09,Contacted
+EVT-7031,FAM-1077,Gaurav Apte (Demo),Amit Joshi,FD Maturity,PNB Housing Finance FD,500000,2027-02-04,Pending
+EVT-7032,FAM-1052,Meera Kulkarni (Demo),Amit Joshi,FD Maturity,ICICI Home Finance FD,1500000,2027-01-19,Pending
+EVT-7033,FAM-1082,Varsha Iyer (Demo),Priya Deshmukh,Redemption / Dividend Idle Cash,Kotak Mahindra MF,250000,2027-03-29,Pending
+EVT-7034,FAM-1017,Deepa Mehta (Demo),Priya Deshmukh,Insurance Renewal,LIC of India,28000,2027-01-22,Contacted
+EVT-7035,FAM-1054,Pallavi Iyer (Demo),Rohan Kulkarni,Redemption / Dividend Idle Cash,ICICI Prudential MF,125000,2027-02-08,Pending
+EVT-7036,FAM-1061,Sneha Joshi (Demo),Rohan Kulkarni,Redemption / Dividend Idle Cash,SBI Mutual Fund,125000,2027-01-28,Renewed / Reinvested
+EVT-7037,FAM-1018,Varsha Patil (Demo),Amit Joshi,Redemption / Dividend Idle Cash,Kotak Mahindra MF,250000,2027-01-14,Contacted
+EVT-7038,FAM-1043,Ritu Patil (Demo),Priya Deshmukh,Insurance Renewal,ICICI Prudential Life,28000,2027-02-20,Pending
+EVT-7039,FAM-1074,Meera Rao (Demo),Rohan Kulkarni,Insurance Renewal,Star Health,65000,2027-01-26,Contacted
+EVT-7040,FAM-1055,Pooja Khedkar (Demo),Rohan Kulkarni,Redemption / Dividend Idle Cash,Parag Parikh MF,125000,2027-03-19,Contacted
+EVT-7041,FAM-1003,Manish Rao (Demo),Rohan Kulkarni,Insurance Renewal,HDFC ERGO Health,18000,2027-01-08,Pending
+EVT-7042,FAM-1040,Ritu Rao (Demo),Rohan Kulkarni,FD Maturity,Shriram Finance FD,500000,2027-02-09,Pending
+EVT-7043,FAM-1044,Meera Gokhale (Demo),Rohan Kulkarni,Redemption / Dividend Idle Cash,Parag Parikh MF,600000,2027-04-11,Pending
+EVT-7044,FAM-1017,Deepa Mehta (Demo),Priya Deshmukh,FD Maturity,PNB Housing Finance FD,1500000,2027-01-19,Contacted
+EVT-7045,FAM-1082,Varsha Iyer (Demo),Priya Deshmukh,FD Maturity,Bajaj Finance FD,200000,2027-02-01,Pending
+EVT-7046,FAM-1054,Pallavi Iyer (Demo),Rohan Kulkarni,Insurance Renewal,Max Life Insurance,18000,2027-01-18,Pending
+EVT-7047,FAM-1013,Sneha Bhatt (Demo),Priya Deshmukh,Insurance Renewal,HDFC ERGO Health,18000,2027-01-20,Contacted
+EVT-7048,FAM-1016,Sachin Bhide (Demo),Priya Deshmukh,FD Maturity,Mahindra Finance FD,1000000,2027-03-21,Contacted
+EVT-7049,FAM-1053,Madhuri Mehta (Demo),Rohan Kulkarni,FD Maturity,Bajaj Finance FD,750000,2027-02-15,Pending
+EVT-7050,FAM-1002,Nitin Shah (Demo),Rohan Kulkarni,Insurance Renewal,HDFC Life,18000,2027-01-27,Contacted
+EVT-7051,FAM-1013,Sneha Bhatt (Demo),Priya Deshmukh,Redemption / Dividend Idle Cash,Mirae Asset MF,250000,2026-12-26,Renewed / Reinvested
+EVT-7052,FAM-1047,Varsha Rao (Demo),Rohan Kulkarni,Redemption / Dividend Idle Cash,SBI Mutual Fund,125000,2027-03-05,Pending
+EVT-7053,FAM-1085,Suresh Mehta (Demo),Rohan Kulkarni,Insurance Renewal,LIC of India,18000,2027-03-16,Pending
+EVT-7054,FAM-1024,Suresh Bhide (Demo),Priya Deshmukh,FD Maturity,Shriram Finance FD,750000,2027-02-08,Contacted
+EVT-7055,FAM-1015,Sanjay Deshpande (Demo),Priya Deshmukh,FD Maturity,PNB Housing Finance FD,750000,2027-03-05,Contacted
+EVT-7056,FAM-1024,Suresh Bhide (Demo),Priya Deshmukh,Insurance Renewal,Star Health,65000,2027-01-31,Pending
+EVT-7057,FAM-1057,Sanjay Shah (Demo),Priya Deshmukh,FD Maturity,Shriram Finance FD,1000000,2027-03-02,Pending
+EVT-7058,FAM-1086,Manish Kulkarni (Demo),Rohan Kulkarni,Redemption / Dividend Idle Cash,HDFC Mutual Fund,600000,2027-02-21,Pending
+EVT-7059,FAM-1002,Nitin Shah (Demo),Rohan Kulkarni,Insurance Renewal,LIC of India,18000,2027-03-17,Pending
+EVT-7060,FAM-1031,Ananya Iyer (Demo),Priya Deshmukh,FD Maturity,PNB Housing Finance FD,350000,2027-01-02,Pending
+EVT-7061,FAM-1074,Meera Rao (Demo),Rohan Kulkarni,Insurance Renewal,Star Health,18000,2027-03-05,Pending
+EVT-7062,FAM-1005,Swati Khedkar (Demo),Amit Joshi,Insurance Renewal,Max Life Insurance,110000,2027-03-27,Pending
+EVT-7063,FAM-1059,Rajesh Bhatt (Demo),Rohan Kulkarni,Redemption / Dividend Idle Cash,Kotak Mahindra MF,400000,2027-03-28,Pending
+EVT-7064,FAM-1085,Suresh Mehta (Demo),Rohan Kulkarni,FD Maturity,Mahindra Finance FD,500000,2026-12-30,Renewed / Reinvested
+EVT-7065,FAM-1071,Nitin Kulkarni (Demo),Rohan Kulkarni,Insurance Renewal,HDFC ERGO Health,65000,2027-01-02,Pending
+EVT-7066,FAM-1026,Ashish Bhatt (Demo),Rohan Kulkarni,FD Maturity,Bajaj Finance FD,200000,2027-03-28,Pending
+EVT-7067,FAM-1082,Varsha Iyer (Demo),Priya Deshmukh,Redemption / Dividend Idle Cash,HDFC Mutual Fund,250000,2027-02-28,Contacted
+EVT-7068,FAM-1068,Rajesh Kamble (Demo),Amit Joshi,Insurance Renewal,ICICI Prudential Life,28000,2027-03-17,Pending
+EVT-7069,FAM-1017,Deepa Mehta (Demo),Priya Deshmukh,FD Maturity,Mahindra Finance FD,1500000,2027-04-27,Pending
+EVT-7070,FAM-1051,Neha Bhide (Demo),Rohan Kulkarni,Redemption / Dividend Idle Cash,Nippon India MF,400000,2027-01-15,Renewed / Reinvested
+EVT-7071,FAM-1071,Nitin Kulkarni (Demo),Rohan Kulkarni,Insurance Renewal,Max Life Insurance,28000,2027-02-19,Contacted
+EVT-7072,FAM-1023,Pallavi Sawant (Demo),Amit Joshi,Insurance Renewal,Max Life Insurance,110000,2027-02-03,Pending
+EVT-7073,FAM-1054,Pallavi Iyer (Demo),Rohan Kulkarni,Insurance Renewal,HDFC Life,18000,2027-02-27,Pending
+EVT-7074,FAM-1086,Manish Kulkarni (Demo),Rohan Kulkarni,FD Maturity,Mahindra Finance FD,350000,2027-02-25,Contacted
+EVT-7075,FAM-1027,Vivek Verma (Demo),Rohan Kulkarni,Insurance Renewal,Max Life Insurance,110000,2027-02-26,Contacted
